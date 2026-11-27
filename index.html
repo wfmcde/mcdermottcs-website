@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Operating Support Services, LLC | Executive Program Governance &amp; AI Adoption</title>
+  <meta name="description" content="Operating Support Services, LLC (ossadvisorygroup.com) — Executive program management, business consulting, and practical AI adoption for organizations and leaders." />
+<!-- Custom SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F172A'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%2310B981' stroke-width='2.5'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-family='Inter,Arial,sans-serif' font-weight='700' font-size='21' letter-spacing='1' fill='%23FFFFFF'%3EOSS%3C/text%3E%3C/svg%3E" />
+
+  <!-- Open Graph & LinkedIn Preview Card -->
+  <link rel="canonical" href="https://ossadvisorygroup.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Operating Support Services, LLC" />
+  <meta property="og:url" content="https://ossadvisorygroup.com/" />
+  <meta property="og:title" content="Operating Support Services, LLC | Executive Program Governance &amp; Practical AI Adoption" />
+  <meta property="og:description" content="Bridging enterprise-scale program delivery with hands-on AI enablement for businesses, leaders, and individuals. Led by William &amp; Debra McDermott in Seattle, WA." />
+  <meta property="og:image" content="https://ossadvisorygroup.com/hero-principals.png" />
+
+  <!-- Twitter / X Summary Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Operating Support Services, LLC | Executive Program Governance &amp; Practical AI Adoption" />
+  <meta name="twitter:description" content="Bridging enterprise-scale program delivery with hands-on AI enablement for businesses, leaders, and individuals." />
+  <meta name="twitter:image" content="https://ossadvisorygroup.com/hero-principals.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          },
+          colors: {
+            slate: {
+              850: '#172033',
+              900: '#0F172A',
+              950: '#090E1A',
+            },
+            emerald: {
+              500: '#10B981',
+              600: '#059669',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-emerald-600 selection:text-white">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-lg bg-slate-900 text-white flex items-center justify-center font-bold tracking-wider text-sm group-hover:bg-emerald-600 transition-colors">
+          OSS
+        </div>
+        <div>
+          <span class="block font-bold text-slate-900 leading-tight">Operating Support Services</span>
+          <span class="block text-xs text-slate-500 tracking-wide uppercase">ossadvisorygroup.com</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+        <a href="#philosophy" class="hover:text-slate-900 transition-colors">Philosophy</a>
+        <a href="#capabilities" class="hover:text-slate-900 transition-colors">Capabilities</a>
+        <a href="#ai-feed" class="hover:text-slate-900 transition-colors">AI Feed</a>
+        <a href="#leadership" class="hover:text-slate-900 transition-colors">Leadership</a>
+        <button onclick="openContactModal('General Advisory Inquiry')" class="bg-slate-900 hover:bg-emerald-600 text-white px-5 py-2.5 rounded-lg font-medium transition-colors cursor-pointer">
+          Schedule Consultation
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative bg-slate-900 text-white overflow-hidden">
+    <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#10B981_1px,transparent_1px)] [background-size:24px_24px]"></div>
+    <div class="max-w-6xl mx-auto px-6 py-16 md:py-24 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <!-- Left Column: Positioning -->
+        <div class="lg:col-span-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-emerald-400 text-xs font-medium tracking-wide mb-6">
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            OPERATING SUPPORT SERVICES, LLC
+          </div>
+          <h1 class="text-4xl md:text-5xl font-bold tracking-tight leading-tight mb-6">
+            Executive Program Governance &amp; <span class="text-emerald-400">Practical AI Adoption</span>
+          </h1>
+          <p class="text-lg text-slate-300 leading-relaxed mb-8">
+            Bridging enterprise-scale program delivery with hands-on AI enablement for businesses, leaders, and individuals. We turn complex initiatives and emerging AI tools into measurable, human-centered results.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <button onclick="openContactModal('Executive Advisory Consultation')" class="bg-emerald-600 hover:bg-emerald-500 text-white px-6 py-3.5 rounded-lg font-semibold transition-colors cursor-pointer">
+              Schedule Consultation &rarr;
+            </button>
+            <a href="#capabilities" class="bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 px-6 py-3.5 rounded-lg font-medium transition-colors">
+              Explore Capabilities
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Principals Portrait -->
+        <div class="lg:col-span-6">
+          <div class="relative rounded-2xl overflow-hidden border border-slate-700/80 shadow-2xl bg-slate-800">
+            <img
+              src="hero-principals.png"
+              alt="William and Debra McDermott at their Puget Sound office desk overlooking Bainbridge ferry and the Olympic Mountains"
+              class="w-full h-auto md:h-[410px] md:object-cover md:object-center block"
+            />
+            <div class="bg-gradient-to-t from-slate-950/90 via-slate-900/40 to-transparent px-6 py-4 flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <p class="text-sm font-semibold text-white">William &amp; Debra McDermott</p>
+                <p class="text-xs text-slate-300">Managing Principals &bull; Seattle &amp; Puget Sound Advisory</p>
+                <div class="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs">
+                   <a href="mailto:bill@ossadvisorygroup.com" class="text-emerald-400 hover:text-emerald-300 transition-colors">bill@ossadvisorygroup.com</a>
+                   <span class="text-slate-600">&bull;</span>
+                   <a href="mailto:debra@ossadvisorygroup.com" class="text-emerald-400 hover:text-emerald-300 transition-colors">debra@ossadvisorygroup.com</a>
+                </div>
+              </div>
+              <span class="text-xs font-medium text-emerald-400 bg-slate-900/80 border border-slate-700 px-3 py-1 rounded-full">
+                Direct Principal Engagement
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Trust Metrics Bar -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-14 pt-10 border-t border-slate-800 text-sm">
+        <div>
+          <span class="block text-2xl font-bold text-white">30+ Yrs</span>
+          <span class="text-slate-400">Enterprise Leadership</span>
+        </div>
+        <div>
+          <span class="block text-2xl font-bold text-white">Fortune 500</span>
+          <span class="text-slate-400">Circle K, IBM &amp; Siemens</span>
+        </div>
+        <div>
+          <span class="block text-2xl font-bold text-white">Dual Focus</span>
+          <span class="text-slate-400">Enterprise &amp; Personal AI</span>
+        </div>
+        <div>
+          <span class="block text-2xl font-bold text-white">Prototype-First</span>
+          <span class="text-slate-400">Rapid, Safe Execution</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guiding Philosophy / Remato Banner -->
+  <section id="philosophy" class="py-16 bg-white border-b border-slate-200">
+    <div class="max-w-4xl mx-auto px-6">
+      <div class="bg-slate-50 border-l-4 border-emerald-600 rounded-r-2xl p-8 md:p-10 shadow-sm">
+        <div class="text-xs font-semibold uppercase tracking-widest text-emerald-700 mb-3">
+          &#9733; Our Guiding Philosophy
+        </div>
+        <blockquote class="font-serif italic text-2xl md:text-3xl text-slate-900 leading-relaxed mb-4">
+          &ldquo;AI itself won't take jobs away from people&mdash;people who master AI will take jobs from those who don't. We partner with leaders and individuals to ensure they lead that shift rather than get left behind by it.&rdquo;
+        </blockquote>
+        <p class="text-slate-600 text-base leading-relaxed">
+          Empowering professionals and organizations to adopt AI with confidence, clarity, and practical guardrails&mdash;whether governing multi-million-dollar enterprise systems or mastering AI in your personal daily workflow.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Capabilities Section with Interactive Filter -->
+  <section id="capabilities" class="py-20 bg-slate-50">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-widest text-emerald-700">What We Deliver</span>
+          <h2 class="text-3xl font-bold text-slate-900 mt-2">Core Advisory &amp; Enablement Pillars</h2>
+        </div>
+
+        <!-- Interactive Filter Tabs -->
+        <div class="inline-flex flex-wrap gap-2 bg-white p-1.5 rounded-xl border border-slate-200 shadow-sm">
+          <button onclick="filterCapabilities('all', this)" class="filter-btn active px-4 py-2 rounded-lg text-sm font-medium bg-slate-900 text-white transition-colors cursor-pointer">
+            All Services
+          </button>
+          <button onclick="filterCapabilities('enterprise', this)" class="filter-btn px-4 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors cursor-pointer">
+            Enterprise &amp; PMO
+          </button>
+          <button onclick="filterCapabilities('ai-business', this)" class="filter-btn px-4 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors cursor-pointer">
+            Business AI Adoption
+          </button>
+          <button onclick="filterCapabilities('ai-personal', this)" class="filter-btn px-4 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors cursor-pointer">
+            Personal AI Coaching
+          </button>
+        </div>
+      </div>
+
+      <!-- Cards Grid -->
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Card 1: Enterprise Program Governance -->
+        <div data-category="enterprise" class="capability-card bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-slate-900 text-emerald-400 flex items-center justify-center font-bold text-lg mb-6">
+              01
+            </div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Enterprise Delivery</span>
+            <h3 class="text-xl font-bold text-slate-900 mt-1 mb-3">Enterprise Program &amp; Vendor Governance</h3>
+            <p class="text-slate-600 leading-relaxed mb-6">
+              Executive oversight for high-stakes cloud migrations, infrastructure refreshes, legacy data transformations, and multi-vendor accountability. We establish clear operational cadence, risk remediation, and executive reporting.
+            </p>
+            <ul class="space-y-2 text-sm text-slate-700 mb-8">
+              <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">&#10003;</span> Cloud Migration &amp; Hardware Refresh Turnarounds</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">&#10003;</span> Vendor Accountability &amp; SLA Remediation</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">&#10003;</span> Legacy Data Pipeline &amp; Continuity Safeguards</li>
+            </ul>
+          </div>
+          <button onclick="openContactModal('Enterprise Program & Vendor Governance')" class="text-sm font-semibold text-emerald-700 hover:text-emerald-600 inline-flex items-center gap-1 cursor-pointer">
+            Inquire about Program Governance &rarr;
+          </button>
+        </div>
+
+        <!-- Card 2: AI Governance & Agentic Systems -->
+        <div data-category="ai-business" class="capability-card bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-bold text-lg mb-6">
+              02
+            </div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-emerald-700">Business AI Adoption</span>
+            <h3 class="text-xl font-bold text-slate-900 mt-1 mb-3">AI Governance &amp; Agentic Workflow Design</h3>
+            <p class="text-slate-600 leading-relaxed mb-6">
+              Move beyond AI hype into safe, repeatable business execution. Using a "prototype-first, then production" methodology, we design architectural guardrails, intake workflows, and practical AI copilots tailored to your team.
+            </p>
+            <ul class="space-y-2 text-sm text-slate-700 mb-8">
+              <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">&#10003;</span> Enterprise AI Governance &amp; Guardrail Frameworks</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">&#10003;</span> Rapid Conversational Prototyping to Production Specs</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">&#10003;</span> Team Enablement &amp; Workflow Automation</li>
+            </ul>
+          </div>
+          <button onclick="openContactModal('Business AI Governance & Workflow Design')" class="text-sm font-semibold text-emerald-700 hover:text-emerald-600 inline-flex items-center gap-1 cursor-pointer">
+            Inquire about Business AI Adoption &rarr;
+          </button>
+        </div>
+
+        <!-- Card 3: PMO & Agile Transformation -->
+        <div data-category="enterprise" class="capability-card bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-slate-900 text-emerald-400 flex items-center justify-center font-bold text-lg mb-6">
+              03
+            </div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Operational Excellence</span>
+            <h3 class="text-xl font-bold text-slate-900 mt-1 mb-3">PMO Modernization &amp; Agile Coaching</h3>
+            <p class="text-slate-600 leading-relaxed mb-6">
+              Right-sized project management offices, Scrum adoption, and collaborative tooling architecture (Smartsheet, Asana, executive dashboards) built to eliminate status-meeting bloat and accelerate delivery.
+            </p>
+            <ul class="space-y-2 text-sm text-slate-700 mb-8">
+              <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">&#10003;</span> Certified ScrumMaster &amp; Agile Team Leadership</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">&#10003;</span> Smartsheet &amp; Portfolio Visibility Architecture</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">&#10003;</span> Custom Executive &amp; Team Workshops</li>
+            </ul>
+          </div>
+          <button onclick="openContactModal('PMO Modernization & Agile Coaching')" class="text-sm font-semibold text-emerald-700 hover:text-emerald-600 inline-flex items-center gap-1 cursor-pointer">
+            Inquire about PMO Advisory &rarr;
+          </button>
+        </div>
+
+        <!-- Card 4: Individual & Executive AI Mastery -->
+        <div data-category="ai-personal" class="capability-card bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-bold text-lg mb-6">
+              04
+            </div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-emerald-700">Personal AI Adoption</span>
+            <h3 class="text-xl font-bold text-slate-900 mt-1 mb-3">1-on-1 AI Fluency for Leaders &amp; Professionals</h3>
+            <p class="text-slate-600 leading-relaxed mb-6">
+              Personalized, judgment-free coaching to help executives, independent professionals, and lifelong learners integrate AI into daily research, writing, planning, and decision-making—turning hesitation into an unfair advantage.
+            </p>
+            <ul class="space-y-2 text-sm text-slate-700 mb-8">
+              <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">&#10003;</span> Practical Prompting &amp; Personal Productivity Systems</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">&#10003;</span> Building Custom Personal Tools Without Heavy Coding</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">&#10003;</span> Safe Privacy, Verification &amp; Critical Thinking Habits</li>
+            </ul>
+          </div>
+          <button onclick="openContactModal('1-on-1 Personal AI Coaching')" class="text-sm font-semibold text-emerald-700 hover:text-emerald-600 inline-flex items-center gap-1 cursor-pointer">
+            Book a Personal AI Session &rarr;
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI Updates Feed & Starter Walkthroughs -->
+  <section id="ai-feed" class="py-20 bg-white border-t border-slate-200">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-widest text-emerald-700">Signal &amp; Enablement</span>
+          <h2 class="text-3xl font-bold text-slate-900 mt-2">AI Signal Feed &amp; Starter Walkthroughs</h2>
+          <p class="text-slate-600 mt-2 max-w-2xl">
+            Automated AI updates paired with practical walkthroughs and governance guides—built to help leaders and everyday users start simply and stay grounded.
+          </p>
+        </div>
+        <span id="feedStatus" class="text-xs font-medium text-slate-500 bg-slate-100 border border-slate-200 px-3 py-1.5 rounded-full self-start md:self-auto">
+          Syncing feed...
+        </span>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <!-- Left Column: Automated AI Feed (7 cols) -->
+        <div class="lg:col-span-7 bg-slate-50 rounded-2xl p-6 md:p-8 border border-slate-200">
+          <div class="flex items-center justify-between mb-5">
+            <h3 class="text-lg font-bold text-slate-900">Latest AI Updates</h3>
+            <span class="text-xs font-semibold uppercase tracking-wider text-emerald-700">Automated Stream</span>
+          </div>
+
+          <div id="aiFeedList" class="divide-y divide-slate-200">
+            <!-- Populated automatically by script below -->
+          </div>
+        </div>
+
+        <!-- Right Column: Curated Videos & Guides (5 cols) -->
+        <div class="lg:col-span-5 space-y-5">
+          <div class="rounded-2xl p-6 bg-slate-900 text-white border border-slate-800">
+            <span class="text-xs font-semibold uppercase tracking-widest text-emerald-400">How Easy AI Can Be</span>
+            <h3 class="text-xl font-bold mt-1 mb-4">Beginner &amp; Practical Video Guides</h3>
+
+            <div class="space-y-4 text-sm">
+              <div class="p-4 rounded-xl bg-slate-800/80 border border-slate-700/80">
+                <p class="font-semibold text-white">How to Use AI Like a Pro (Beginner's Guide 2026)</p>
+                <p class="text-slate-300 text-xs mt-1 leading-relaxed">
+                  Straightforward walkthrough on writing clear prompts, catching AI mistakes, and building simple daily habits.
+                </p>
+                <a href="https://www.youtube.com/watch?v=2-zQLTp9yyc" target="_blank" rel="noopener noreferrer" class="inline-block mt-2.5 text-xs font-semibold text-emerald-400 hover:text-emerald-300">
+                  Watch on YouTube &rarr;
+                </a>
+              </div>
+
+              <div class="p-4 rounded-xl bg-slate-800/80 border border-slate-700/80">
+                <p class="font-semibold text-white">How to Actually Use AI Tools in 2026 (Full Guide)</p>
+                <p class="text-slate-300 text-xs mt-1 leading-relaxed">
+                  Broader look at everyday AI tools and practical ways to put them to work without getting overwhelmed.
+                </p>
+                <a href="https://www.youtube.com/watch?v=HPw4eiqOZfU" target="_blank" rel="noopener noreferrer" class="inline-block mt-2.5 text-xs font-semibold text-emerald-400 hover:text-emerald-300">
+                  Watch on YouTube &rarr;
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="rounded-2xl p-6 bg-slate-50 border border-slate-200">
+            <span class="text-xs font-semibold uppercase tracking-widest text-emerald-700">Playbooks &amp; Guardrails</span>
+            <h3 class="text-lg font-bold text-slate-900 mt-1 mb-3">Leadership &amp; Workflow References</h3>
+            <ul class="space-y-3 text-sm">
+              <li>
+                <a href="https://larridin.com/solutions/ai-governance-the-complete-enterprise-guide-2026" target="_blank" rel="noopener noreferrer" class="font-semibold text-slate-900 hover:text-emerald-700">
+                  AI Governance: The Complete Enterprise Guide 2026 &rarr;
+                </a>
+                <p class="text-xs text-slate-600 mt-0.5">Risk tiering, sanctioned vs. unsanctioned tools, and NIST/ISO alignment.</p>
+              </li>
+              <li>
+                <a href="https://www.liminal.ai/blog/enterprise-ai-governance-guide" target="_blank" rel="noopener noreferrer" class="font-semibold text-slate-900 hover:text-emerald-700">
+                  Enterprise AI Governance: Complete Implementation Guide (2026) &rarr;
+                </a>
+                <p class="text-xs text-slate-600 mt-0.5">Practical rollout steps and operational guardrails for organizations.</p>
+              </li>
+              <li>
+                <a href="https://toolmindai.com/ai-for-youtube-content-creation/" target="_blank" rel="noopener noreferrer" class="font-semibold text-slate-900 hover:text-emerald-700">
+                  How to Use AI for YouTube Content Creation in 2026 &rarr;
+                </a>
+                <p class="text-xs text-slate-600 mt-0.5">Human verification, lived experience, and transparent AI disclosure.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Leadership / Principals Section -->
+  <section id="leadership" class="py-20 bg-white border-t border-slate-200">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="max-w-2xl mb-14">
+        <span class="text-xs font-semibold uppercase tracking-widest text-emerald-700">Managing Principals</span>
+        <h2 class="text-3xl font-bold text-slate-900 mt-2">Seasoned Operators, Not Career Theorists</h2>
+        <p class="text-slate-600 mt-3 leading-relaxed">
+          Every engagement is led directly by our principals—combining decades of Fortune 500 enterprise delivery, financial governance, and hands-on AI systems engineering.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Bill McDermott -->
+        <div class="rounded-2xl border border-slate-200 p-8 bg-slate-50">
+          <div class="flex items-center gap-4 mb-6">
+            <div class="w-14 h-14 rounded-full bg-slate-900 text-white flex items-center justify-center font-bold text-lg">
+              WM
+            </div>
+            <div>
+              <h3 class="text-xl font-bold text-slate-900">William (Bill) McDermott</h3>
+              <p class="text-sm font-medium text-emerald-700">Managing Director &amp; Principal Advisor</p>
+            </div>
+          </div>
+          <p class="text-sm text-slate-600 leading-relaxed mb-4">
+            Senior Infrastructure, Data Center &amp; AI Program Leader with over three decades directing gray-shell data center builds, multi-site consolidations, cloud migrations, and $36M+ enterprise outsourcing portfolios at Circle K, Siemens, and IBM. Proven track record rescuing distressed programs and delivering complex infrastructure transitions ahead of schedule and under budget. Pairs executive PMO and P&amp;L governance with hands-on applied AI engineering—building production Python ETL pipelines, financial modeling applications, and enterprise AI guardrails.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Enterprise Infrastructure &amp; Data Centers</span>
+            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">$36M+ Portfolio &amp; P&amp;L Governance</span>
+            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Strategic AI Governance &amp; Agentic AI</span>
+            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Python ETL &amp; Full-Stack AI Prototyping</span>
+            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Cloud Migrations &amp; Turnarounds</span>
+            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Credentials: CSM, Google AI Pro, Smartsheet</span>
+          </div>
+        </div>
+
+        <!-- Debra McDermott -->
+        <div class="rounded-2xl border border-slate-200 p-8 bg-slate-50">
+          <div class="flex items-center gap-4 mb-6">
+            <div class="w-14 h-14 rounded-full bg-emerald-700 text-white flex items-center justify-center font-bold text-lg">
+              DM
+            </div>
+            <div>
+              <h3 class="text-xl font-bold text-slate-900">Debra McDermott</h3>
+              <p class="text-sm font-medium text-emerald-700">Managing Principal &amp; Program Consultant</p>
+            </div>
+          </div>
+          <p class="text-slate-600 text-sm leading-relaxed mb-6">
+            Senior project and program executive with 25+ years directing enterprise-wide technology transformation, PMO development, and portfolio strategy across healthcare, financial services, manufacturing/logistics, retail, and technology sectors. Proven track record leading programs of 45+ concurrent strategic initiatives and portfolios ranging from $250K to $10M, translating executive vision into governed, measurable business outcomes. Recognized for building PMOs from the ground up, developing high-performing teams, and driving risk mitigation, process improvement, and executive stakeholder alignment.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Program &amp; Portfolio Governance</span>
+            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">PMO Design, Build &amp; Maturity</span>
+            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Cross-Functional &amp; Multi-Stakeholder Alignment</span>
+            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Change &amp; Turnaround Leadership</span>
+            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Budget, Risk &amp; Resource Stewardship</span>
+            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium text-slate-700">Process Improvement &amp; Agile/PMI (PMP, CSM, Lean Six Sigma Green Belt)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+<!-- APPLIED BUILDS & TOOLING PREVIEW GRID -->
+<section id="applied-tooling" class="py-16 bg-slate-50 border-t border-slate-200">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="max-w-2xl mb-10">
+      <span class="text-xs font-semibold uppercase tracking-widest text-emerald-700">
+        Applied Builds &amp; Decision-Support Tooling
+      </span>
+      <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mt-2">
+        Operational &amp; Planning Prototypes
+      </h2>
+      <p class="text-slate-600 mt-2 leading-relaxed">
+        Practical tools built using architecture-led AI engineering—translating complex business,
+        regulatory, and financial rules into transparent, guardrail-driven software.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- Card 1: Six-Year Rolling Tax & Retirement Planner -->
+      <article class="flex flex-col justify-between rounded-2xl bg-white border border-slate-200 p-6 shadow-xs hover:border-emerald-600/50 transition-colors">
+        <div>
+          <div class="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">
+            Decision-Support Model &bull; Preview
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mb-2">
+            Six-Year Rolling Tax &amp; Retirement Planner
+          </h3>
+          <p class="text-sm text-slate-600 leading-relaxed mb-5">
+            Multi-year S-Corp compensation, state revenue apportionment, and defined benefit /
+            retirement cash-flow modeling built with explicit statutory guardrails and reconciliation checks.
+          </p>
+        </div>
+        <a href="/rolling-tax-planner.html" class="inline-flex items-center text-sm font-semibold text-emerald-700 hover:text-emerald-600">
+          Explore Preview &rarr;
+        </a>
+      </article>
+
+      <!-- Duplicate this <article> block for future applications -->
+    </div>
+  </div>
+</section>
+  
+  <!-- CTA & Footer -->
+  <footer class="bg-slate-900 text-slate-300 py-16">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-12 border-b border-slate-800">
+        <div>
+          <h2 class="text-2xl md:text-3xl font-bold text-white">Ready to modernize your delivery or master AI?</h2>
+          <p class="text-slate-400 mt-2">Available for selective fractional advisory, program turnarounds, and 1-on-1 executive AI coaching.</p>
+        </div>
+        <button onclick="openContactModal('Advisory & AI Enablement Inquiry')" class="bg-emerald-600 hover:bg-emerald-500 text-white px-6 py-3.5 rounded-lg font-semibold transition-colors shrink-0 cursor-pointer">
+          Start a Conversation
+        </button>
+      </div>
+      <div class="pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 gap-4">
+        <p>&copy; 2026 Operating Support Services, LLC (<span class="text-slate-400">ossadvisorygroup.com</span>). All rights reserved.</p>
+        <p>Seattle, WA &bull; Enterprise Governance &amp; AI Adoption</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Consultation Modal -->
+  <div id="contactModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/70 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-8 shadow-2xl border border-slate-200 relative">
+      <button onclick="closeContactModal()" class="absolute top-5 right-5 text-slate-400 hover:text-slate-700 text-xl font-bold cursor-pointer">&times;</button>
+      <span class="text-xs font-semibold uppercase tracking-widest text-emerald-700">Direct Principal Inquiry</span>
+      <h3 class="text-2xl font-bold text-slate-900 mt-1 mb-2">Connect with Operating Support Services</h3>
+      <p class="text-sm text-slate-600 mb-6">Share a brief note on your initiative or AI goals. You'll work directly with Bill or Debra.</p>
+
+      <form id="inquiryForm" onsubmit="handleFormSubmit(event)" class="space-y-4">
+       <div>
+          <label for="recipientSelect" class="block text-xs font-semibold uppercase text-slate-600 mb-1">Direct To</label>
+          <select id="recipientSelect" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm bg-white text-slate-900 focus:outline-none focus:border-emerald-600">
+            <option value="bill@ossadvisorygroup.com">William (Bill) McDermott — bill@ossadvisorygroup.com</option>
+            <option value="debra@ossadvisorygroup.com">Debra McDermott — debra@ossadvisorygroup.com</option>
+            <option value="bill@ossadvisorygroup.com,debra@ossadvisorygroup.com">Both Principals — Bill &amp; Debra McDermott</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold uppercase text-slate-600 mb-1">Topic of Interest</label>
+          <input id="topicInput" type="text" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-emerald-600" required />
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-semibold uppercase text-slate-600 mb-1">Your Name</label>
+            <input id="nameInput" type="text" placeholder="Jane Doe" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-emerald-600" required />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold uppercase text-slate-600 mb-1">Email Address</label>
+            <input id="emailInput" type="email" placeholder="jane@company.com" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-emerald-600" required />
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold uppercase text-slate-600 mb-1">How Can We Help?</label>
+          <textarea id="detailsInput" rows="3" placeholder="Tell us about your program governance challenge, team workshop, or personal AI coaching goals..." class="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-emerald-600" required></textarea>
+        </div>
+        <button type="submit" class="w-full bg-slate-900 hover:bg-emerald-600 text-white py-3 rounded-lg font-semibold text-sm transition-colors cursor-pointer">
+          Send Inquiry
+        </button>
+      </form>
+
+      <div id="formConfirmation" class="hidden text-center py-6">
+       <div class="w-12 h-12 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center mx-auto mb-3 text-xl font-bold">&#10003;</div>
+       <h4 class="text-lg font-bold text-slate-900">Inquiry Sent</h4>
+       <p class="text-sm text-slate-600 mt-1 mb-5">Thank you &mdash; your message has been delivered directly to Operating Support Services, LLC.</p>
+       <div class="flex flex-col items-center gap-3">
+         <button onclick="closeContactModal()" class="bg-emerald-600 hover:bg-emerald-500 text-white px-6 py-2.5 rounded-lg text-sm font-medium transition-colors cursor-pointer">
+           Close
+         </button>
+         <a id="mailtoFallback" href="#" class="text-xs text-slate-500 hover:text-emerald-700 underline transition-colors">
+           Prefer to send a copy via your email app? &rarr;
+         </a>
+       </div>
+     </div>
+    </div>
+  </div>
+
+  <script>
+    function filterCapabilities(category, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => {
+        b.classList.remove('bg-slate-900', 'text-white');
+        b.classList.add('text-slate-600');
+      });
+      btn.classList.add('bg-slate-900', 'text-white');
+      btn.classList.remove('text-slate-600');
+
+      document.querySelectorAll('.capability-card').forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    function openContactModal(topic) {
+      document.getElementById('topicInput').value = topic;
+      document.getElementById('inquiryForm').classList.remove('hidden');
+      document.getElementById('formConfirmation').classList.add('hidden');
+      const modal = document.getElementById('contactModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeContactModal() {
+      const modal = document.getElementById('contactModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+   async function handleFormSubmit(e) {
+      e.preventDefault();
+      const topic = document.getElementById('topicInput').value;
+      const name = document.getElementById('nameInput').value;
+      const email = document.getElementById('emailInput').value;
+      const details = document.getElementById('detailsInput').value;
+      const recipient = document.getElementById('recipientSelect')?.value || 'bill@ossadvisorygroup.com';
+
+      const subject = encodeURIComponent(`[OSS Advisory Inquiry] ${topic} - ${name}`);
+      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nTopic: ${topic}\n\nDetails:\n${details}`);
+      document.getElementById('mailtoFallback').href = `mailto:${recipient}?subject=${subject}&body=${body}`;
+
+      const submitBtn = e.target.querySelector('button[type="submit"]');
+      const originalBtnText = submitBtn ? submitBtn.textContent : '';
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending...';
+      }
+
+      try {
+        const response = await fetch('https://oss-contact-form.wfmcde.workers.dev', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ recipient, topic, name, email, details })
+        });
+
+        if (!response.ok) {
+          throw new Error('Direct delivery failed');
+        }
+
+        document.getElementById('inquiryForm').classList.add('hidden');
+        document.getElementById('formConfirmation').classList.remove('hidden');
+      } catch (err) {
+        // Fallback: reveal confirmation screen with manual mailto link if Worker fails
+        document.getElementById('inquiryForm').classList.add('hidden');
+        document.getElementById('formConfirmation').classList.remove('hidden');
+      } finally {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = originalBtnText;
+        }
+      }
+    }
+
+    // Point this to a JSON feed endpoint (such as a Cloudflare Worker that fetches & caches an RSS feed)
+    const AI_FEED_ENDPOINT = 'https://oss-ai-feed.wfmcde.workers.dev';
+
+    const FALLBACK_AI_ITEMS = [
+      {
+        title: 'Start with One Daily Task Before Scaling Workflows',
+        source: 'OSS Advisory Note',
+        date: 'Current',
+        summary: 'Pick a repeatable personal or team task—drafting, summarizing notes, or structuring a plan—and verify outputs before automating.',
+        url: 'https://www.youtube.com/watch?v=2-zQLTp9yyc'
+      },
+      {
+        title: 'Keep Guardrails Clear as Teams Adopt AI Tools',
+        source: 'Governance & Risk',
+        date: 'Current',
+        summary: 'Define approved tools, protect sensitive data, and pair fast prototyping with clear human review checkpoints.',
+        url: 'https://larridin.com/solutions/ai-governance-the-complete-enterprise-guide-2026'
+      },
+      {
+        title: 'Human Judgment Remains the Differentiator',
+        source: 'Leadership Perspective',
+        date: 'Current',
+        summary: 'AI speeds up drafting and exploration, while domain context, accountability, and clear decisions stay with people.',
+        url: 'https://www.liminal.ai/blog/enterprise-ai-governance-guide'
+      }
+    ];
+
+    function renderAiFeed(items, statusText) {
+      const listEl = document.getElementById('aiFeedList');
+      const statusEl = document.getElementById('feedStatus');
+      if (!listEl) return;
+
+      listEl.innerHTML = items.slice(0, 5).map(item => `
+        <article class="py-4 first:pt-0 last:pb-0">
+          <div class="flex items-center justify-between gap-2 text-xs text-slate-500 mb-1">
+            <span class="font-semibold text-emerald-700">${item.source || 'AI Update'}</span>
+            <span>${item.date || ''}</span>
+          </div>
+          <h4 class="font-semibold text-slate-900 text-base leading-snug">
+            <a href="${item.url || '#ai-feed'}" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-700 transition-colors">
+              ${item.title}
+            </a>
+          </h4>
+          ${item.summary ? `<p class="text-sm text-slate-600 mt-1 leading-relaxed">${item.summary}</p>` : ''}
+        </article>
+      `).join('');
+
+      if (statusEl && statusText) {
+        statusEl.textContent = statusText;
+      }
+    }
+
+    async function loadAiFeed() {
+      if (!AI_FEED_ENDPOINT) {
+        renderAiFeed(FALLBACK_AI_ITEMS, 'Curated starter feed (ready for live endpoint)');
+        return;
+      }
+
+      try {
+        const res = await fetch(AI_FEED_ENDPOINT);
+        if (!res.ok) throw new Error('Feed request failed');
+        const data = await res.json();
+        const items = Array.isArray(data) ? data : (data.items || []);
+        if (!items.length) throw new Error('Empty feed');
+        renderAiFeed(items, 'Live automated feed');
+      } catch (err) {
+        renderAiFeed(FALLBACK_AI_ITEMS, 'Showing curated highlights');
+      }
+    }
+
+    loadAiFeed();
+  </script>
+</body>
+</html>
