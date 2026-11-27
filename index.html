@@ -295,35 +295,33 @@
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
 
-    // Automatically probe pic1..pic10 (case-insensitive extensions) and render any uploaded photos
+// Fast parallel gallery loader with versioned caching
     (async function loadProjectGallery() {
       const MAX_PICS = 18;
-      const EXTENSIONS = ["jpg", "JPG", "jpeg", "JPEG", "png", "PNG", "webp", "WEBP"];
+      const GALLERY_VERSION = 2; // Bump this number (3, 4, ...) only when replacing an existing photo
+      const EXTENSIONS = ["JPG", "jpg", "PNG", "png", "JPEG", "jpeg", "WEBP", "webp"];
       const gallerySection = document.getElementById("gallery");
       const galleryGrid = document.getElementById("gallery-grid");
 
-  const cacheBuster = Date.now();
-
-   function checkImage(src) {
-     return new Promise((resolve) => {
-       const bustedUrl = `${src}?v=${cacheBuster}`;
-       const img = new Image();
-       img.onload = () => resolve(bustedUrl);
-       img.onerror = () => resolve(null);
-       img.src = bustedUrl;
-     });
-   }
-
-      const foundUrls = [];
-      for (let i = 1; i <= MAX_PICS; i++) {
+      async function findSlotImage(index) {
         for (const ext of EXTENSIONS) {
-          const valid = await checkImage(`pic${i}.${ext}`);
-          if (valid) {
-            foundUrls.push({ url: valid, index: i });
-            break;
+          const url = `pic${index}.${ext}?v=${GALLERY_VERSION}`;
+          try {
+            const res = await fetch(url, { method: "HEAD" });
+            if (res.ok) return { url, index };
+          } catch {
+            // Ignore network errors and try next extension
           }
         }
+        return null;
       }
+
+      // Check all 18 slots simultaneously instead of one-by-one
+      const results = await Promise.all(
+        Array.from({ length: MAX_PICS }, (_, idx) => findSlotImage(idx + 1))
+      );
+
+      const foundUrls = results.filter(Boolean);
 
       if (foundUrls.length > 0) {
         gallerySection.classList.remove("hidden");
