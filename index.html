@@ -308,7 +308,8 @@
           const url = `pic${index}.${ext}?v=${GALLERY_VERSION}`;
           try {
             const res = await fetch(url, { method: "HEAD" });
-            if (res.ok) return { url, index };
+            const type = res.headers.get("content-type") || "";
+            if (res.ok && type.startsWith("image/")) return { url, index };
           } catch {
             // Ignore network errors and try next extension
           }
